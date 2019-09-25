@@ -1,3 +1,5 @@
+Diese Anleitung gilt für das `Helfy backend v0.1`
+
 Der Server von Helfy ist im Ordner `backend` zu finden.
 
 # Server vorbereiten
